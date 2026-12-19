@@ -10,7 +10,7 @@ import { ProductsModule } from './products/products.module.js';
       host: 'localhost',
       port: 5432,
       username: 'postgres',
-      password: 'Admin',
+      password: 'admin',
       database: 'product_inventory_db',
       autoLoadEntities: true,
       synchronize: true,
